@@ -1,0 +1,27 @@
+body {
+  background-color: rgb(98, 218, 255);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+form {
+  background-color: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px #0000001a;
+  max-width: 400px;
+  margin: auto;
+  text-align: center;
+}
+h2 {
+  text-align: center;
+  color: #333;
+}
+input {
+  border-radius: 20px;
+  color: black;
+}
+button {
+  border-radius: 40px;
+  background-color: blue;
+  color: black;
+}

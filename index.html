@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Localizador</title>
+    <link rel="stylesheet" href="css/cep.css">
+
+<body>
+    <h2>Localize pelo CEP</h2>
+
+    <form id="CEP">
+        <label for="cep">CEP:</label><br><br>
+        <input type="text" id="cep" maxlength="9" placeholder="Digite o CEP"><br><br>
+
+        <button type="button" onclick="buscar()">Buscar Endereço</button><br><br>
+    </form>
+    <br><br>
+
+    <form id="Localizador">
+<label for="logradouro">Logradouro:</label><br>
+<input type="text" id="logradouro" readonly><br><br>
+<label for="bairro">Bairro:</label><br>
+<input type="text" id="bairro" readonly><br><br>
+<label for="localidade">Localidade:</label><br>
+<input type="text" id="localidade" readonly><br><br>
+<label for="estado">Estado:</label><br>
+<input type="text" id="estado" readonly><br><br>
+    </form>
+<script src="js/cep.js"></script>
+</body>
+</html>
